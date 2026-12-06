@@ -1,25 +1,16 @@
-# Patrick Padgett — DevOps / SRE Engineer
+# Patrick Padgett
 
-DevOps & Cloud Engineer in Greater Tampa Bay, FL — Kubernetes, Terraform,
-Ansible, CI/CD on AWS, Azure and GCP. 25 years of production Linux; kept
-Sprint's 50-server billing mediation estate at 99.999% for 14 years.
+DevOps, SRE, and platform engineer in the Tampa Bay area, open to remote, hybrid, contract, or full-time work. I have run production Linux since 1996, including fourteen years on-call for Sprint's billing mediation estate and the Kubernetes rollout of Jabil's iFactory platform across about 112 plants. The usual stack is Kubernetes, Terraform, Ansible, and CI/CD on AWS, Azure, and GCP; the repositories below are the public work I maintain.
 
-**Open to work:** DevOps Engineer, Forward Deployed Engineer, Software Engineer,
-Systems Administrator — hybrid / on-site within 50 miles of Tampa, or remote.
+## Selected work
 
-- 📄 Résumé: https://work.patpadgett.com
-- 💼 LinkedIn: https://linkedin.com/in/patpadgett
-- ✉️ pat@patpadgett.com
+- **[corkscrew](https://github.com/patpadgett/corkscrew)** — SSH through HTTP proxies, written in C. I am the original author. It has 197 stars and is packaged for Debian, Ubuntu, Red Hat, CentOS, FreeBSD, and Cygwin.
+- **[warden](https://github.com/patpadgett/warden)** — A passkey-locked reverse proxy and dashboard for a homelab: native WebAuthn, TLS with certificate renewal, a WireGuard mesh, and systemd, Docker, and Helm deploys.
+- **[spdng](https://github.com/patpadgett/spdng)** — A maintained speedtest CLI with mtr-style path analysis. Python, zero extra dependencies, on [PyPI](https://pypi.org/project/spdng/) and [Homebrew](https://github.com/patpadgett/homebrew-spdng).
+- **[hndl](https://github.com/patpadgett/hndl)** — A live Linux process file-descriptor and I/O inspector, in the spirit of htop, for open handles, locks, and rates.
+- **[rot](https://github.com/patpadgett/rot)** — An offline terminal dashboard for git-repository health: churn, complexity, ownership, and rot, with JSON output for CI.
+- **[huh](https://github.com/patpadgett/huh)** — "What is this string?" Ranked readings of timestamps, JWTs, cron lines, and similar input, each with the Unix one-liner that reproduces the answer. On [PyPI](https://pypi.org/project/whatsthis/) as `whatsthis`.
 
-## Tools I ship
+## Contact
 
-- **corkscrew** — tunnel SSH through HTTP proxies. C, 197★, in Debian/Ubuntu/
-  RHEL/CentOS/FreeBSD/Cygwin. https://github.com/patpadgett/corkscrew
-- **spdng** — maintained speedtest CLI with mtr-style path analysis. Python,
-  PyPI + Homebrew. https://github.com/patpadgett/spdng
-- **huh** — "what is this string?" decoder for epochs, JWTs, cron lines and
-  more. Python, PyPI `whatsthis`. https://github.com/patpadgett/huh
-- **undo** — the shell undo button for mv/cp/rm/chmod. Python.
-  https://github.com/patpadgett/undo
-- **whom** — who to ask about a file, and are they awake? Python, PyPI
-  `whom-cli`. https://github.com/patpadgett/whom
+[work.patpadgett.com](https://work.patpadgett.com) · [resume.patpadgett.com](https://resume.patpadgett.com) · pat@patpadgett.com
